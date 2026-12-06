@@ -1,0 +1,8 @@
+.env
+*.db
+*.pem
+*.tar.gz
+__pycache__/
+.venv/
+.pytest_cache/
+result.json

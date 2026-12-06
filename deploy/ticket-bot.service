@@ -1,0 +1,14 @@
+[Unit]
+Description=Telegram ticket sales bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/ticket_bot
+ExecStart=/opt/ticket_bot/.venv/bin/python bot.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
